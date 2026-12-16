@@ -1,17 +1,3 @@
-console.log('IT’S ALIVE!');
-
-function $$(selector, context = document) {
-  return Array.from(context.querySelectorAll(selector));
-}
-
-// let navLinks = $$("nav a");
-
-// let currentLink = navLinks.find(
-//   (a) => a.host === location.host && a.pathname === location.pathname,
-// );
-
-// currentLink?.classList.add('current');
-
 document.body.insertAdjacentHTML(
   'afterbegin',
   `
@@ -42,10 +28,7 @@ if ("colorScheme" in localStorage) {
   select.value = saved;
 }
 
-const BASE_PATH =
-  location.hostname === "localhost" || location.hostname === "127.0.0.1"
-    ? "/"
-    : "/portfolio/";
+const BASE_PATH = new URL(".", import.meta.url).pathname;
 
 
 let pages = [
@@ -76,7 +59,7 @@ for (let p of pages) {
 
   a.classList.toggle(
     'current',
-    a.host === location.host && a.pathname === location.pathname,
+    a.host === location.host && a.pathname === location.pathname.replace(/index.html$/, ""),
   );
 
   if (a.host !== location.host) {
@@ -86,6 +69,8 @@ for (let p of pages) {
 
   nav.append(a);
 }
+
+nav.append(document.querySelector('.color-scheme'));
 
 export async function fetchJSON(url) {
   try {
@@ -129,19 +114,21 @@ export function renderProjects(projects, containerElement, headingLevel = "h2") 
   for (let project of projects) {
     const article = document.createElement("article");
 
-    // use defaults if properties are missing
-    const title = project.title || "Untitled Project";
-    const description = project.description || "No description available.";
-    const image = project.image || "https://vis-society.github.io/labs/2/images/empty.svg";
 
+    const {title, description, image, year, month, topic, github, live, link} = project;
+    const date = month ? new Date(year, month - 1).toLocaleString('en-US', {month:'short', year:'numeric'}) : year;
+    const preview = image ? '<img loading="lazy" alt="" src="' + BASE_PATH + image + '">' : '';
     article.innerHTML = `
-      <${headingLevel}>${title}</${headingLevel}>
-      <img src="${image}" alt="${title}">
-        <div>
-          <p>${description}</p>
-          <p class="project-year">${project.year}</p>
+      ${preview}
+      <div class="card-body">
+        <small>${date}${topic ? ' · ' + topic : ''}</small>
+        <${headingLevel}>${title}</${headingLevel}>
+        <p>${description}</p>
+        <div class="links">
+          ${live || link ? '<a href="' + (live || link) + '">View project ↗</a>' : ''}
+          ${github ? '<a href="' + github + '">GitHub ↗</a>' : ''}
         </div>
-    `;
+      </div>`;
     containerElement.appendChild(article);
   }
 }

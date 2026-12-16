@@ -1,3 +1,20 @@
+.contact-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+.contact-links a {
+  display: grid;
+  gap: .5rem;
+  padding: 1.4rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--surface);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.contact-links a:is(:hover, :focus-visible) { border-color: var(--color-accent) }
 :root {
   color-scheme: light dark;
   --ink: light-dark(#142c36,#edf8f6);

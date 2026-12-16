@@ -1,5 +1,5 @@
 {
-  "devDependencies": {
-    "elocuent": "^0.0.4"
+  "scripts": {
+    "refresh-meta": "node meta/refresh.mjs"
   }
 }

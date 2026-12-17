@@ -1,110 +1,51 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resume</title>
-    <link rel="stylesheet" href="../style.css">
-    <script type="module" src="../global.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Résumé · Colin Tran</title>
+  <link rel="icon" href="../images/ct.svg">
+  <link rel="stylesheet" href="../style.css">
+  <script type="module" src="../global.js"></script>
 </head>
-
-<body class="resume">
-
-  <h1>Colin Tran</h1>
-  <a href="../contact/">Contact</a>
-
-  <!-- Education -->
-  <section>
-    <header>
+<body>
+<main>
+  <div class="resume">
+    <div class="heading"><h1>Colin Tran</h1><a class="primary" download href="Colin-Tran.pdf">Download PDF ↓</a></div>
+    <div class="links"><span>San Diego, CA</span><a href="mailto:colintran04@gmail.com">colintran04@gmail.com</a><a href="https://github.com/Colin-Tran">github.com/Colin-Tran</a><a href="https://colin-tran.github.io/portfolio/">Portfolio</a><a href="https://www.linkedin.com/in/colin-tran-7b7227309/">LinkedIn</a></div>
+    <section>
       <h2>Education</h2>
-    </header>
-
-    <article>
-
-    <h3>Westview High School</h3>
-      <time>2018 - 2022</time>
-
-    <h3>San Diego Miramar College </h3>
-      <time>2022 - 2024</time>
-
-      <h3>University of California, San Diego</h3>
-      <p>B.S. in Data Science</p>
-      <p>
-        Minor in Business
-        </p>
-
-        <p> Relevant Coursework: DSC 10, DSC 20, DSC 30, DSC 40A, DSC 40B, DSC 80, DSC 100, DSC 102, DSC 106, DSC 140A, DSC 140B</p>
-
-      <time>2024 – 2027</time>
-
-    </article>
-  </section>
-
-
-  <!-- Work Experience -->
-  <section>
-      <header>
-        <h2>Experience</h2>
-      </header>
-    
-    <article>
-      <h3>Sharetea/Purltea Barista</h3>
-      <time>Jan 2026 – May 2026</time>
-      <p>
-       Worked in a fast-paced team environment preparing drinks and food items, 
-       maintaining cleanliness and quality standards, assisting with opening/closing duties, 
-       and providing friendly customer service.
-      </p>
-    </article>
-      
-    <article>
-      <h3>Amazon Fulfillment Center Associate</h3>
-      <time>Mar 2023 – Sept 2024</time>
-      <p>
-        Worked in warehouse operations and customer service, handling inventory,
-        order fulfillment, and maintaining efficiency in a fast-paced environment.
-      </p>
-    </article>
-
-    <article>
-      <h3>Raising Cane's Crewmember</h3>
-      <time>Jul 2022 – Oct 2022</time>
-      <p>
-        Assisted in front-of-house and kitchen operations, providing customer service,
-        food preparation, and maintaining cleanliness and teamwork in a high-volume setting.
-      </p>
-    </article>
-
-  </section>
-
-  <section>
-    <h2>Selected projects</h2>
-    <h3>Mix Scout</h3>
-    <p>Built a Python app for ranking DJ transitions and editing cue points on interactive waveforms.</p>
-    <h3><a href="https://github.com/Colin-Tran/Drone-Simulation-Project-DSC180">Drone Simulation</a></h3>
-    <p>Worked on drone navigation and position tracking in Isaac Lab, including simulated hover tests.</p>
-    <a href="../projects/">All projects →</a>
-  </section>
-  <!-- Skills -->
-  <section>
-    <header>
-      <h2>Skills</h2>
-    </header>
-
-    <ul>
-      <li>Java</li>
-      <li>Python</li>
-      <li>SQL</li>
-      <li>R</li>
-      <li>Git</li>
-      <li>Data Analysis</li>
-      <li>Numpy</li>
-      <li>Pandas</li>
-      <li>Data Visualization</li>
-      <li>LaTeX</li>
-
-    </ul>
-  </section>
-
+      <h3>University of California, San Diego <time>Expected June 2027</time></h3>
+      <p>B.S. in Data Science · Minor in Business</p>
+      <h3>San Diego Miramar College <time>2022 – 2024</time></h3>
+      <p>Computer and Information Sciences · GPA 3.94</p>
+    </section>
+    <section>
+      <h2>Technical skills</h2>
+      <p><strong>Programming</strong> · Python, SQL, Java, R, JavaScript, pandas, NumPy, Git</p>
+      <p><strong>Machine learning</strong> · PyTorch, scikit-learn, librosa, Gymnasium, Stable-Baselines3, Isaac Sim, Isaac Lab</p>
+      <p><strong>Visualization</strong> · D3, Mapbox, Streamlit</p>
+    </section>
+    <section>
+      <h2>Selected projects</h2>
+      <h3>Mix Scout <time>December 2026</time></h3>
+      <p>Built a Streamlit app that ranks DJ transitions by tempo, key, energy, genre and audio similarity. Extracted MFCC and chroma features with librosa and grouped tracks using K-means.</p>
+      <p>Trained a gradient-boosted classifier on 453 tracks. On 126 held-out tracks, it matched 518 of 929 reference cues within one beat.</p>
+      <h3>Drone Flight in Variable Winds <time>Fall 2026</time></h3>
+      <p>Compared PID, PPO and Soft Actor-Critic controllers in a team capstone using NVIDIA Isaac Sim. Evaluated 560 flights per controller across seven routes, eight wind profiles and ten random seeds.</p>
+      <p>Analyzed paired tracking errors using 95% bootstrap intervals and Wilcoxon signed-rank tests with Holm correction.</p>
+      <h3>League of Legends Match Outcomes <time>December 2025</time></h3>
+      <p>Analyzed 19,822 team performances. Raised test accuracy from 82.5% to 95.0% by comparing teams’ objective control and tuning logistic regression with five-fold cross-validation.</p>
+    </section>
+    <section>
+      <h2>Experience & leadership</h2>
+      <p>Officer, UCSD Keebs · Member, Data Science Student Society</p>
+      <h3>Barista · Sharetea / Purl Tea Del Mar <time>Jan – May 2026</time></h3>
+      <p>Coordinated orders and drink preparation with teammates during peak hours.</p>
+      <h3>Fulfillment Center Associate · Amazon <time>Mar 2023 – Sep 2024</time></h3>
+      <p>Investigated inventory discrepancies and resolved order errors involving damaged goods.</p>
+    </section>
+  </div>
+</main>
 </body>
 </html>

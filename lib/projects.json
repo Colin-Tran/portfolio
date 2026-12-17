@@ -1,147 +1,278 @@
 [
-    {
-        "title": "Mix Scout",
-        "month": 12,
-        "topic": "Audio software",
-        "description": "I built a DJ prep app that suggests the next track by tempo, key, energy and sound. I can audition transitions on a waveform and label cue points to train a personalized model.",
-        "image": "images/mix.svg",
-        "year": 2026
-    },
-    {
-        "title": "Drone Simulation",
-        "month": 11,
-        "topic": "Robotics",
-        "description": "For DSC 180A, I worked on an Isaac Lab simulation for testing how a drone holds position and navigates around floating obstacles. The project includes hover tests and reinforcement learning configurations.",
-        "image": "images/drone.svg",
-        "github": "https://github.com/Colin-Tran/Drone-Simulation-Project-DSC180",
-        "year": 2026
-    },
-    {
-        "title": "Learning to Run",
-        "month": 10,
-        "topic": "Reinforcement learning",
-        "description": "I trained a HalfCheetah agent for 100,000 steps using proximal policy optimization (PPO) in Stable-Baselines3. I then replayed its learned movements in Gymnasium to inspect its gait.",
-        "image": "images/run.svg",
-        "year": 2026
-    },
-    {
-        "title": "Walking Routes in Downtown San Diego",
-        "description": "Our interactive map compares walking routes using streetlight coverage, crime data and walkability. UC San Diego recognized it as one of the best projects in the DSC 106 showcase.",
-        "image": "images/dsc106Final.png",
-        "github": "https://github.com/Colin-Tran/dsc106-spr26-finalproject-SD_Route_Choice",
-        "live": "https://colin-tran.github.io/dsc106-spr26-finalproject-SD_Route_Choice/",
-        "year": 2026
-    },
-    {
-        "title": "DSC 106 Project 2 --Police Accountability and Persuasive Data Visualization",
-        "description": "Created a data visualization project examining whether police officers with extensive complaint histories face greater or fewer repercussions than typical officers. Designed and compared opposing visual narratives using the same dataset, demonstrating how choices such as aggregation, normalization, binning, color, and chart design can influence interpretation and support different conclusions.",
-        "image": "images/dsc106_proj2.png",
-        "github": "https://github.com/Colin-Tran/DSC106_Project2",
-        "live": "https://colin-tran.github.io/DSC106_Project2/",
-        "year": 2026
-    },
-    {
-        "title": "Bike Pathing and Traffic Visualization",
-        "description": "Interactive visualization of Bluebikes traffic patterns across Boston and Cambridge using Mapbox and D3.",
-        "image": "images/bike_proj.png",
-        "github": "https://github.com/Colin-Tran/bikewatching",
-        "live": "https://colin-tran.github.io/bikewatching/",
-        "year": 2026
-    },
-    {
-        "title": "This portfolio website for DSC 106!",
-        "description": "Developed a personal portfolio website using HTML, CSS, and JavaScript to showcase projects and experience. Implemented responsive layouts using CSS Grid, dynamic content rendering from JSON data, and reusable JavaScript functions. Integrated features such as dark mode, automated navigation, and GitHub API data to create an interactive and data-driven user experience.",
-        "image": "images/personal_website.png",
-        "github": "https://github.com/Colin-Tran/portfolio",
-        "live": null,
-        "year": 2026
-    },
-    {
-        "title": "DSC 80 Project 3 -- Language Modeling & Text Generation System",
-        "description": "Developed a natural language processing system in Python to model and generate text using probabilistic methods. Implemented uniform, unigram, and n-gram language models, computed word sequence probabilities, and generated text through sampling. Built custom tokenization and preprocessing pipelines and applied web scraping techniques to collect training data from Project Gutenberg.",
-        "image": null,
-        "github": null,
-        "live": null,
-        "year": 2026
-    },
-    {
-        "title": "DSC 140B Project -- SoCal Guesser",
-        "description": "Built a convolutional neural network (CNN) to classify images by different Southern Californian (socal) cities, including San Diego, Los Angeles, SLO, Bakersfield, Riverside, and Anaheim. The model learns visual features from city landscapes and predicts correct location based on patterns the CNN identifies, such as environment, architecture, and scenery.",
-        "image": "images/socalGuesser.png",
-        "github": "https://github.com/Colin-Tran/socal-guesser-cnn",
-        "live": null,
-        "year": 2026
-    },
-    {
-        "title": "DSC 80 Final Project --League of Legends -- An Objectives Analysis",
-        "description": "For this project, I analyzed the importance of objectives in League of Legends. I used data from the Riot Games Esports to analyze the relationship between different objectives and objective control with winning. I found that teams that secure more objectives tend to win more often, highlighting the strategic importance of objectives in the game.",
-        "image": "images/DSC80Final.png",
-        "github": "https://github.com/Colin-Tran/LeagueOfLegends-Objectives-Analysis",
-        "live": null,
-        "year": 2026
-    },
-    {
-        "title": "DSC 80 Project 2 -- Loan Data Analysis & Financial Modeling System",
-        "description": "Developed a data analysis pipeline in Python using pandas to analyze loan datasets and model financial outcomes. Cleaned and transformed data, computed correlations, and performed hypothesis testing using permutation tests. Implemented federal and state tax systems to calculate disposable income, integrated multiple datasets, and detected statistical phenomena such as Simpson’s paradox through grouped analysis.",
-        "image": null,
-        "github": null,
-        "live": null,
-        "year": 2025
-    },
-    {
-        "title": "DSC 80 Project 1 -- Course Grade Analysis & Statistical Modeling",
-        "description": "Developed a data analysis pipeline in Python using pandas to model a full course grading system. Implemented weighted grade calculations, lateness penalties, and score normalization, and applied statistical methods (z-scores) to simulate grade redemption policies. Performed section-level analysis, ranked student performance, and visualized grade distributions using heatmaps.",
-        "image": null,
-        "github": null,
-        "live": null,
-        "year": 2025
-    },
-    {
-        "title": "DSC 20 Final Project -- Full Image and Audio Processing System",
-        "description": "I built Python tools for image filters and audio effects, including edge detection, pixelation, reverb and speed changes. I also implemented a k-nearest neighbors image classifier.",
-        "image": null,
-        "github": null,
-        "live": null,
-        "year": 2025
-    },
-    {
-        "title": "DSC 10 Midterm Project -- An Analysis into Taylor Swift's Music",
-        "description": "Analyzed a dataset of Taylor Swift songs using Spotify audio features and lyric data. Created visualizations to explore trends over time, built a song recommendation system based on audio similarity, and performed text analysis on lyrics to identify patterns and keywords.",
-        "image": null,
-        "github": null,
-        "live": null,
-        "year": 2024
-    },
-    {
-        "title": "DSC 10 Final Project -- An Analysis into the TV show Friends",
-        "description": "Performed exploratory data analysis on Friends datasets to evaluate episode ratings, director performance, and character dialogue patterns. Used bootstrapping and statistical inference to guide decisions for a hypothetical reboot strategy.",
-        "image": "images/DSC10Final.png",
-        "github": null,
-        "live": null,
-        "year": 2024
-    },
-    {
-        "title": "Wix Portfolio Website (for Graphic Design Class)",
-        "description": "Developed a personal portfolio website using wix to showcase high school projects.",
-        "image": "images/wix_website.png",
-        "link": "https://colintran04.wixsite.com/portfolio",
-        "live": null,
-        "year": 2022
-    },
-    {
-        "title": "Asteroids Game Remake",
-        "description": "Recreated the classic arcade game Asteroids in Java, implementing core gameplay mechanics such as player movement, shooting, asteroid collisions, and scoring. Designed a hitbox system for accurate collision detection and built a round and life system to manage game progression. Focused on object-oriented design and real-time game logic.",
-        "image": "images/controlGif.gif",
-        "github": null,
-        "live": null,
-        "year": 2022
-    },
-    {
-        "title": "Tower Defense Game",
-        "description": "Developed a tower defense game featuring core gameplay mechanics such as enemy waves, player defenses, and strategic placement. Focused on implementing game logic, object-oriented design, and interactive gameplay systems.",
-        "image": "images/tower_defense.gif",
-        "github": "https://github.com/Colin-Tran/TowerDefenseGame",
-        "live": null,
-        "year": 2022
-    }
+  {
+    "title": "Mix Scout",
+    "month": 12,
+    "description": "I built a DJ assistant that ranks tracks for a mix and predicts where to place cue points.",
+    "image": "images/mix.svg",
+    "year": 2026,
+    "id": "mix-scout",
+    "category": "Machine learning",
+    "tags": [
+      "Python",
+      "Streamlit",
+      "librosa"
+    ],
+    "method": "I extracted chroma and MFCC features, measured cosine similarity and clustered songs with K-means. Adjustable weights let the DJ decide how much tempo, key, energy, genre and sound matter.",
+    "result": "I trained a gradient-boosted classifier on 453 tracks. On 126 held-out tracks, it matched 518 of 929 reference cues within one beat. That measures coverage of reference cues, not precision. A waveform editor lets me correct suggestions before a set."
+  },
+  {
+    "title": "Drone Flight in Variable Winds",
+    "month": 11,
+    "description": "Our UC San Diego capstone team tested how accurately three controllers could follow a flight path as wind conditions changed.",
+    "image": "images/drone.svg",
+    "github": "https://github.com/Colin-Tran/Drone-Simulation-Project-DSC180",
+    "year": 2026,
+    "id": "drone",
+    "category": "Robotics",
+    "tags": [
+      "Isaac Sim",
+      "Isaac Lab",
+      "PPO",
+      "SAC"
+    ],
+    "method": "We compared a PID baseline with proximal policy optimization (PPO) and Soft Actor-Critic (SAC). We matched starting states and wind patterns across controllers so each comparison used the same conditions.",
+    "result": "I helped evaluate 7 routes × 8 wind profiles × 10 seeds, or 560 flights per controller. We compared paired differences in root mean square error using bootstrap intervals and Wilcoxon signed-rank tests with a Holm correction. Pairing separates controller differences from variation between trials."
+  },
+  {
+    "title": "Learning to Run",
+    "month": 10,
+    "description": "I trained a HalfCheetah agent to move forward in a simulated environment.",
+    "image": "images/run.svg",
+    "year": 2026,
+    "id": "halfcheetah",
+    "category": "Robotics",
+    "tags": [
+      "Gymnasium",
+      "Stable-Baselines3",
+      "PPO"
+    ],
+    "method": "I configured PPO with a multilayer perceptron and a budget of 100,000 training steps. I saved the policy and replayed it with deterministic actions.",
+    "result": "With seed 42, the saved policy advanced 6.325 meters over 200 steps. The trace shows how unevenly it moves. A single run gives a useful diagnostic, but estimating typical performance would take multiple seeds."
+  },
+  {
+    "title": "Walking Downtown San Diego",
+    "description": "Our four-person team mapped how streetlights, reported incidents and walkability vary across downtown routes.",
+    "image": "images/dsc106Final.png",
+    "github": "https://github.com/Colin-Tran/dsc106-spr26-finalproject-SD_Route_Choice",
+    "live": "https://colin-tran.github.io/dsc106-spr26-finalproject-SD_Route_Choice/",
+    "year": 2026,
+    "id": "walkability",
+    "category": "Visualization",
+    "tags": [
+      "Geospatial analysis",
+      "Interactive maps"
+    ],
+    "method": "We combined streetlight locations, police incident reports and road data to compare walking routes. The map lets visitors explore how choosing different priorities changes the suggested path.",
+    "result": "UC San Diego recognized our work as one of the best projects in the DSC 106 showcase. Streetlight coverage and reported incidents describe a route, but neither can guarantee pedestrian safety."
+  },
+  {
+    "title": "Police Accountability",
+    "description": "I made opposing visual arguments from one police complaints dataset to show how aggregation and chart design can change the story.",
+    "image": "images/dsc106_proj2.png",
+    "github": "https://github.com/Colin-Tran/DSC106_Project2",
+    "live": "https://colin-tran.github.io/DSC106_Project2/",
+    "year": 2026,
+    "id": "accountability",
+    "category": "Visualization",
+    "tags": [
+      "Data storytelling",
+      "Statistics"
+    ],
+    "notes": "Created a data visualization project examining whether police officers with extensive complaint histories face greater or fewer repercussions than typical officers. Designed and compared opposing visual narratives using the same dataset, demonstrating how choices such as aggregation, normalization, binning, color, and chart design can influence interpretation and support different conclusions."
+  },
+  {
+    "title": "Boston Bike Traffic",
+    "description": "Interactive visualization of Bluebikes traffic patterns across Boston and Cambridge using Mapbox and D3.",
+    "image": "images/bike_proj.png",
+    "github": "https://github.com/Colin-Tran/bikewatching",
+    "live": "https://colin-tran.github.io/bikewatching/",
+    "year": 2026,
+    "id": "bikes",
+    "category": "Visualization",
+    "tags": [
+      "D3",
+      "Mapbox"
+    ]
+  },
+  {
+    "title": "Portfolio Analytics",
+    "description": "I built this site with a searchable project catalog and an interactive dashboard that reconstructs source changes from Git history.",
+    "image": "images/personal_website.png",
+    "github": "https://github.com/Colin-Tran/portfolio",
+    "live": "../meta/",
+    "year": 2026,
+    "id": "portfolio",
+    "category": "Web & games",
+    "tags": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ]
+  },
+  {
+    "title": "Language Modeling",
+    "description": "I built three probabilistic language models to generate text from Project Gutenberg books.",
+    "image": null,
+    "github": null,
+    "live": null,
+    "year": 2026,
+    "id": "language",
+    "category": "Machine learning",
+    "tags": [
+      "Python",
+      "NLP",
+      "N-grams"
+    ],
+    "notes": "Developed a natural language processing system in Python to model and generate text using probabilistic methods. Implemented uniform, unigram, and n-gram language models, computed word sequence probabilities, and generated text through sampling. Built custom tokenization and preprocessing pipelines and applied web scraping techniques to collect training data from Project Gutenberg."
+  },
+  {
+    "title": "SoCal Guesser",
+    "description": "I trained a convolutional neural network to identify which of six California cities appears in a photograph.",
+    "image": "images/socalGuesser.png",
+    "live": null,
+    "year": 2026,
+    "id": "socal",
+    "category": "Machine learning",
+    "tags": [
+      "PyTorch",
+      "CNN",
+      "Computer vision"
+    ],
+    "method": "My PyTorch pipeline resizes RGB images to 64 × 32 pixels. Three convolution and pooling stages expand the feature channels from 16 to 64. I used Adam to train the classifier.",
+    "result": "The prediction script chooses among Anaheim, Bakersfield, Los Angeles, Riverside, San Diego and San Luis Obispo. A useful next test would hold out entire neighborhoods to check whether the model generalizes beyond familiar streets."
+  },
+  {
+    "title": "League of Legends Match Outcomes",
+    "description": "I analyzed objective control in 19,822 team performances after filtering over 118,000 records.",
+    "image": "images/DSC80Final.png",
+    "github": "https://github.com/Colin-Tran/LeagueOfLegends-Objectives-Analysis",
+    "live": null,
+    "year": 2025,
+    "id": "league",
+    "category": "Machine learning",
+    "tags": [
+      "Python",
+      "Logistic regression"
+    ],
+    "method": "I engineered features comparing opposing teams and tuned logistic regression with five-fold cross-validation.",
+    "result": "Test accuracy rose from 82.5% to 95.0%. A permutation test showed that accuracy varied by game duration (p < 0.001), so the aggregate score hides important differences between short and long games."
+  },
+  {
+    "title": "Loan and Tax Analysis",
+    "description": "I tested relationships between loan characteristics and disposable income and explored how grouping can reverse a trend.",
+    "image": null,
+    "github": null,
+    "live": null,
+    "year": 2025,
+    "id": "loans",
+    "category": "Analytics",
+    "tags": [
+      "Python",
+      "pandas",
+      "Permutation tests"
+    ],
+    "notes": "Developed a data analysis pipeline in Python using pandas to analyze loan datasets and model financial outcomes. Cleaned and transformed data, computed correlations, and performed hypothesis testing using permutation tests. Implemented federal and state tax systems to calculate disposable income, integrated multiple datasets, and detected statistical phenomena such as Simpson’s paradox through grouped analysis."
+  },
+  {
+    "title": "Course Grade Modeling",
+    "description": "I simulated grade policies to see how weighting, late penalties and score normalization affect students across course sections.",
+    "image": null,
+    "github": null,
+    "live": null,
+    "year": 2025,
+    "id": "grades",
+    "category": "Analytics",
+    "tags": [
+      "Python",
+      "pandas",
+      "Statistics"
+    ],
+    "notes": "Developed a data analysis pipeline in Python using pandas to model a full course grading system. Implemented weighted grade calculations, lateness penalties, and score normalization, and applied statistical methods (z-scores) to simulate grade redemption policies. Performed section-level analysis, ranked student performance, and visualized grade distributions using heatmaps."
+  },
+  {
+    "title": "Image and Audio Processing",
+    "description": "I built Python tools for image filters and audio effects, including edge detection, pixelation, reverb and speed changes. I also implemented a k-nearest neighbors image classifier.",
+    "image": null,
+    "github": null,
+    "live": null,
+    "year": 2025,
+    "id": "media",
+    "category": "Machine learning",
+    "tags": [
+      "Python",
+      "KNN"
+    ]
+  },
+  {
+    "title": "Song Discovery with Taylor Swift",
+    "description": "I used Spotify audio features to recommend similar Taylor Swift songs and traced changes in lyrics over time.",
+    "image": null,
+    "github": null,
+    "live": null,
+    "year": 2024,
+    "id": "songs",
+    "category": "Analytics",
+    "tags": [
+      "Python",
+      "Spotify",
+      "NLP"
+    ],
+    "notes": "Analyzed a dataset of Taylor Swift songs using Spotify audio features and lyric data. Created visualizations to explore trends over time, built a song recommendation system based on audio similarity, and performed text analysis on lyrics to identify patterns and keywords."
+  },
+  {
+    "title": "Friends Episode Ratings",
+    "description": "I analyzed ratings, directors and character dialogue to explore which elements of Friends might carry into a reboot.",
+    "image": "images/DSC10Final.png",
+    "github": null,
+    "live": null,
+    "year": 2024,
+    "id": "friends",
+    "category": "Analytics",
+    "tags": [
+      "Python",
+      "Bootstrapping"
+    ],
+    "notes": "Performed exploratory data analysis on Friends datasets to evaluate episode ratings, director performance, and character dialogue patterns. Used bootstrapping and statistical inference to guide decisions for a hypothetical reboot strategy."
+  },
+  {
+    "title": "Graphic Design Portfolio",
+    "description": "I designed a Wix site to showcase my high school graphic design work.",
+    "image": "images/wix_website.png",
+    "link": "https://colintran04.wixsite.com/portfolio",
+    "live": null,
+    "year": 2022,
+    "id": "design",
+    "category": "Web & games",
+    "tags": [
+      "Wix"
+    ]
+  },
+  {
+    "title": "Asteroids",
+    "description": "I implemented movement, collision detection and scoring in a Java arcade game.",
+    "image": "images/controlGif.gif",
+    "github": null,
+    "live": null,
+    "year": 2022,
+    "id": "asteroids",
+    "category": "Web & games",
+    "tags": [
+      "Java"
+    ],
+    "notes": "Recreated the classic arcade game Asteroids in Java, implementing core gameplay mechanics such as player movement, shooting, asteroid collisions, and scoring. Designed a hitbox system for accurate collision detection and built a round and life system to manage game progression. Focused on object-oriented design and real-time game logic."
+  },
+  {
+    "title": "Tower Defense",
+    "description": "I built a strategy game in which players position defenses to stop waves of enemies.",
+    "image": "images/tower_defense.gif",
+    "github": "https://github.com/Colin-Tran/TowerDefenseGame",
+    "live": null,
+    "year": 2022,
+    "id": "tower",
+    "category": "Web & games",
+    "tags": [
+      "Game design"
+    ],
+    "notes": "Developed a tower defense game featuring core gameplay mechanics such as enemy waves, player defenses, and strategic placement. Focused on implementing game logic, object-oriented design, and interactive gameplay systems."
+  }
 ]

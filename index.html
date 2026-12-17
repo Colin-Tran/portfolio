@@ -1,27 +1,33 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Colin Tran: Personal site and portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <script type="module" src="global.js"></script>
-    <script src="index.js" type="module" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data science portfolio · Colin Tran</title>
+  <link rel="icon" href="images/ct.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="global.js"></script>
+  <script type="module" src="index.js"></script>
 </head>
 <body>
 <main>
   <section class="hero">
     <div>
-      <small>Data Science · UC San Diego</small>
-      <h1>Colin Tran<span>.</span></h1>
-      <p>I build tools for DJs and train agents in simulation. My work explores how machines learn from sound, movement and feedback.</p>
-      <div class="links"><a class="primary" href="projects/">Explore projects →</a><a href="resume/">View résumé</a></div>
+      <small>Data science · UC San Diego</small>
+      <h1>Hi, I’m<br>Colin Tran<span>.</span></h1>
+      <p>I’m a data science student working on machine learning, robotics and music. I test how drones handle wind and build tools that help DJs plan their next mix.</p>
+      <div class="links"><a class="primary" href="#featured">Explore my work ↓</a><a href="resume/Colin-Tran.pdf" download>Download résumé ↓</a></div>
     </div>
     <img src="images/colin_japan_photo.jpg" alt="Colin Tran in Japan">
   </section>
-  <div class="heading"><h2>Recent work</h2><a href="projects/">All projects →</a></div>
-  <div class="projects"></div>
-  <div id="profile-stats"></div>
+  <div class="heading" id="featured"><h2>Featured projects</h2><a href="projects/">All projects →</a></div>
+  <div class="projects featured"></div>
+  <section class="activity">
+    <div class="heading"><h2>GitHub activity</h2><a href="https://github.com/Colin-Tran">View GitHub ↗</a></div>
+    <p id="day" aria-live="polite"></p>
+    <div id="calendar" aria-hidden="true"></div>
+    <div class="heading"><label>Inspect a day <input type="date" id="pick-day"></label><span>Fewer <b data-level="0"></b> <b data-level="1"></b> <b data-level="2"></b> <b data-level="3"></b> More</span></div>
+  </section>
 </main>
 </body>
 </html>

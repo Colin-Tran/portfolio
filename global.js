@@ -1,139 +1,67 @@
-document.body.insertAdjacentHTML(
-  'afterbegin',
-  `
-	<label class="color-scheme">
-		Theme:
-		<select>
-			<option value="light dark">Automatic</option>
-      <option value="light">Light</option>
-      <option value="dark">Dark</option>
-		</select>
-	</label>`,
-);
+export const base = new URL('.', import.meta.url).pathname;
+const pages = ['', 'about', 'projects', 'resume', 'contact'];
+const labels = ['Home', 'About', 'Projects', 'Résumé', 'Contact'];
+const path = location.pathname.slice(base.length).split('/')[0];
+document.body.insertAdjacentHTML('afterbegin', `
+  <header class="site-header">
+    <a class="brand" href="${base}"><img src="${base}images/ct.svg" width="40" height="40" alt="">Colin Tran</a>
+    <button id="menu" aria-controls="navigation" aria-expanded="false">Menu</button>
+    <nav id="navigation">${pages.map((page,i) =>
+      `<a href="${base}${page ? page+'/' : ''}" ${path===page?'aria-current="page"':''}>${labels[i]}</a>`).join('')}
+    </nav>
+    <select aria-label="Color theme" id="theme">
+      <option value="light dark">System</option><option value="light">Light</option><option value="dark">Dark</option>
+    </select>
+  </header>`);
+document.body.insertAdjacentHTML('beforeend', `
+  <footer><strong>© ${new Date().getFullYear()} Colin Tran</strong>
+    <a href="https://www.linkedin.com/in/colin-tran-7b7227309/">LinkedIn</a>
+    <a href="https://github.com/Colin-Tran">GitHub</a>
+    <a href="https://www.instagram.com/colin__tran/">Instagram</a>
+    <a href="mailto:colintran04@gmail.com">Email</a>
+    <a href="${base}meta/">Meta</a>
+  </footer>`);
 
-let select = document.querySelector(".color-scheme select");
-
-select.addEventListener("input", function (event) {
-  console.log("color scheme changed to", event.target.value);
-
-  document.documentElement.style.setProperty('color-scheme', event.target.value);
-  localStorage.colorScheme = event.target.value;
+const theme = document.querySelector('#theme');
+theme.value = localStorage.colorScheme || 'light dark';
+document.documentElement.style.colorScheme = theme.value;
+theme.onchange = () => {
+  localStorage.colorScheme = theme.value;
+  document.documentElement.style.colorScheme = theme.value;
+};
+const menu = document.querySelector('#menu');
+menu.onclick = () => menu.setAttribute('aria-expanded', menu.getAttribute('aria-expanded') !== 'true');
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+    menu.click();
+    menu.focus();
+  }
 });
 
-if ("colorScheme" in localStorage) {
-  let saved = localStorage.colorScheme;
-
-  document.documentElement.style.setProperty("color-scheme", saved);
-
-  select.value = saved;
-}
-
-const BASE_PATH = new URL(".", import.meta.url).pathname;
-
-
-let pages = [
-  { url: "", title: "Home" },
-  { url: "projects/", title: "Projects" },
-  { url: "contact/", title: "Contact" },
-  { url: "resume/", title: "Resume" },
-  { url: "meta/", title: "Meta" },
-  { url: "https://github.com/Colin-Tran", title: "GitHub" },
-];
-
-
-let nav = document.createElement('nav');
-document.body.prepend(nav);
-
-for (let p of pages) {
-  let url = p.url;
-  let title = p.title;
-
-  url = !url.startsWith('http') ? BASE_PATH + url : url;
-
-  // next step: create link and add it to nav
-
-  // Create link and add it to nav
-  let a = document.createElement('a');
-  a.href = url;
-  a.textContent = title;
-
-  a.classList.toggle(
-    'current',
-    a.host === location.host && a.pathname === location.pathname.replace(/index.html$/, ""),
-  );
-
-  if (a.host !== location.host) {
-    a.target = "_blank";
-  }
-
-
-  nav.append(a);
-}
-
-nav.append(document.querySelector('.color-scheme'));
-
 export async function fetchJSON(url) {
-  try {
-    // Fetch the JSON file from the given URL
-    const response = await fetch(url);
-
-    if (!response.ok) {
-      throw new Error(`Failed to fetch projects: ${response.statusText}`);
-    }
-
-    const data = await response.json();
-    return data;
-
-  } catch (error) {
-    console.error('Error fetching or parsing JSON data:', error);
-  }
-}                                                                                                     
-
-export function renderProjects(projects, containerElement, headingLevel = "h2") {
-
-  // check container
-  if (!containerElement) {
-    console.error("Invalid container element");
-    return;
-  }
-
-  containerElement.innerHTML = "";
-  
-  // check if headings are valid
-  const validHeadings = ["h1", "h2", "h3", "h4", "h5", "h6"];
-
-  if (!validHeadings.includes(headingLevel)) {
-    headingLevel = "h2";
-  }
-
-  if (!projects || projects.length === 0) {
-    containerElement.innerHTML = "<p>No projects available.</p>";
-    return;
-  }
-
-  for (let project of projects) {
-    const article = document.createElement("article");
-
-
-    const {title, description, image, year, month, topic, github, live, link} = project;
-    const date = month ? new Date(year, month - 1).toLocaleString('en-US', {month:'short', year:'numeric'}) : year;
-    const preview = image ? '<img loading="lazy" alt="" src="' + BASE_PATH + image + '">' : '';
-    article.innerHTML = `
-      ${preview}
-      <div class="card-body">
-        <small>${date}${topic ? ' · ' + topic : ''}</small>
-        <${headingLevel}>${title}</${headingLevel}>
-        <p>${description}</p>
-        <div class="links">
-          ${live || link ? '<a href="' + (live || link) + '">View project ↗</a>' : ''}
-          ${github ? '<a href="' + github + '">GitHub ↗</a>' : ''}
-        </div>
-      </div>`;
-    containerElement.appendChild(article);
-  }
+  const response = await fetch(url);
+  if (!response.ok) throw new Error(response.statusText);
+  return response.json();
 }
 
-export async function fetchGitHubData(username) {
-  // return statement here
-  return fetchJSON(`https://api.github.com/users/${username}`);
+export const tags = p => '<div class="tags">' + p.tags.map(t => '<span>'+t+'</span>').join('')+'</div>';
+export function externalLinks(p) {
+  return (p.live || p.link ? `<a href="${p.live || p.link}">Live project ↗</a>` : '') +
+    (p.github ? `<a href="${p.github}">GitHub ↗</a>` : '');
+}
+
+export function renderProjects(projects, container, heading = 'h2') {
+  container.innerHTML = projects.map(p => {
+    const url = base+'projects/detail.html?id='+p.id;
+    return `<article>
+      ${p.image ? `<a href="${url}" tabindex="-1" aria-hidden="true"><img loading="lazy" src="${base+p.image}" alt=""></a>` : ''}
+      <div class="card-body">
+        <small>${p.category} · ${p.year}</small>
+        <${heading}><a href="${url}">${p.title}</a></${heading}>
+        <p>${p.description}</p>
+        ${tags(p)}
+        <div class="links"><a href="${url}">${p.method?'Case study':'Details'} →</a>${externalLinks(p)}</div>
+      </div>
+    </article>`;
+  }).join('') || '<p>No matching projects. Try a different category or year.</p>';
 }
